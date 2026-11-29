@@ -31,12 +31,7 @@ spec:
           whenUnsatisfiable: ScheduleAnyway
           labelSelector:
             matchLabels: {app: vprofile-app}
-      securityContext:
-        runAsNonRoot: true
-        runAsUser: 10001
-        runAsGroup: 10001
-        fsGroup: 10001
-        seccompProfile: {type: RuntimeDefault}
+      
       initContainers:
         # Don't start Tomcat until MySQL answers on 3306
         - name: wait-for-db
