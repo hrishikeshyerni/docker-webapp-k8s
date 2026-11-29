@@ -69,8 +69,8 @@ spec:
           # Spring + Hibernate boot is slow: allow up to ~3 minutes
           startupProbe:
             httpGet: {path: /health, port: http}
-            periodSeconds: 5
-            failureThreshold: 36
+            periodSeconds: 10
+            failureThreshold: 60
           readinessProbe:
             httpGet: {path: /health, port: http}
             periodSeconds: 10
