@@ -51,7 +51,7 @@ spec:
             capabilities: {drop: ["ALL"]}
       containers:
         - name: app
-          image: shaikmustafa/rishiapp:latest   # <-- change to your image
+          image: shaikmustafa/rishiwebapp:latest   # <-- change to your image
           imagePullPolicy: IfNotPresent
           ports:
             - {name: http, containerPort: 8080}
